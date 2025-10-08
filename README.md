@@ -265,7 +265,7 @@ sudo yum makecache
 ## Git
 Configure Git to use Chinese mirrors for faster clone speeds:
 ```bash
-# GitHub mirror
+# GitHub mirror (fastgit has been discontinued)
 git config --global url."https://hub.fastgit.xyz/".insteadOf "https://github.com/"
 
 # Or use gitclone.com
@@ -273,6 +273,12 @@ git config --global url."https://gitclone.com/github.com/".insteadOf "https://gi
 
 # Reset to original (if needed)
 git config --global --unset url."https://hub.fastgit.xyz/".insteadOf
+
+# Set ghproxy as mirror (Currently Recommended: Domain name keep changing occasionally, have a look at the webpage for more details. https://ghproxy.link/)
+git config --global url."https://ghfast.top/https://github.com/".insteadOf "https://github.com/"
+
+# Or use it directly without config
+git clone https://ghfast.top/https://github.com/username/repository.git
 ```
 
 
